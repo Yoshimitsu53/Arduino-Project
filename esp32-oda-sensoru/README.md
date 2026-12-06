@@ -2,9 +2,7 @@
 
 ESP32, DHT11 sensöründen sıcaklık ve nemi okuyup küçük bir web sayfasında yayınlar. Telefonundan tarayıcıya ESP32'nin IP adresini yazınca değerleri canlı görürsün, sayfa her 2 saniyede güncellenir. Uygulama kurmana gerek yok.
 
-<p align="center">
-  <img src="docs/telefon_ekrani.png" width="260" alt="Telefonda görünen ekran">
-</p>
+
 
 > Instagram'daki videodan geldiysen hoş geldin 👋 Daha fazla proje için: **[@esp5.3](https://www.instagram.com/esp5.3/)**
 
